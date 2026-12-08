@@ -1,7 +1,7 @@
-<h1 align="center">Olá, eu sou o Thalles 👋</h1>
+<h1 align="center">Olá, eu sou o Thales dos Santos Leal 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor web freelancer</b><br>
+  <b>Desenvolvedor web freelancer · Sapucaia do Sul/RS</b><br>
   Crio sites rápidos, bonitos e fáceis de achar no Google para profissionais e pequenos negócios.
 </p>
 
@@ -48,3 +48,12 @@
 - SEO local, para o cliente aparecer no Google da sua cidade
 - Botão de WhatsApp e agendamento integrados
 - Domínio próprio e publicação no ar
+
+## 📲 Vamos conversar?
+
+Quer um site para o seu negócio? Me chama:
+
+<p>
+  <a href="https://wa.me/5551986460227"><img src="https://img.shields.io/badge/WhatsApp-(51)%2098646--0227-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="https://instagram.com/sl.thalles"><img src="https://img.shields.io/badge/Instagram-@sl.thalles-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</p>
